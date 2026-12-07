@@ -21,7 +21,7 @@
 * **ボイド（空隙）**：射影条件や受け入れ窓から外れる、あるいは空隙として切り分けられる幾何学的領域。
 ## 2. 大規模網目とボイドの幾何学（$E_8 \to H_4$・黄金比・受け入れ窓）
 
-![Cosmic Web Filament and Void Geometry (E8 to H4 Projection)](E8_H4_Cosmic_Web_Projection (092))
+![Cosmic Web Filament and Void Geometry (E8 to H4 Projection)](E8_H4_Cosmic_Web_Projection (092)png)
 
 宇宙の大規模構造に見られるフィラメント状の連なりと空隙（ボイド）は、初期密度揺らぎの重力成長やダークマターハローの凝集履歴ではなく、高次対称構造から $H_4$ 側への射影、黄金比（$\tau$）に関わる非結晶・準周期的な幾何配置、および受け入れ条件（$P_2$ 側の受け入れ窓など）の幾何学的な現れとして位置づけられる。
 

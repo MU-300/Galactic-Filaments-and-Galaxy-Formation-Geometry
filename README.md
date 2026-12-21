@@ -2,6 +2,7 @@
 
 * **Author / 著者:** Moriaki Mizuno (`MU-300`)
 * **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
+* [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25476990.svg)](https://doi.org/10.5281/zenodo.25476990)
 * **License / ライセンス:** CC0 1.0 Universal (Public Domain Dedication)
 
 ---

@@ -101,6 +101,10 @@ In the fixed-parameter two-arm galactic projection figure (`galactic_2arms.png`)
 3. **青線（渦巻腕：$`0 < s < s_{\text{warp}}`$ の展開相）**：$`s = 0`$ 付近の遷移・均衡境界を越えた $`0 < s < s_{\text{warp}}`$ の領域において、離散巡回ステップ $`C_n`$ に沿って位相が展開する主骨格である。2本の腕は180°の対称位置から出発し、約270°（3/4周）ほど弧を描きながら外方へ広がる。
 4. **赤線と立ち上がり（外縁ワープ・放出：$`s \ge s_{\text{warp}}`$ の安定化アポトーシス）**：外縁の閾値（$`s \ge s_{\text{warp}}`$）に達すると、ホップ拘束の緩和に伴って面内から上下（$`Z`$ 方向・直交方向）へ反れ上がっていく「立ち上がり」が現れる。これは余剰となった自由度や位相のズレを外方へ逃がし、内側構造の整合と安定を保つ「安定化アポトーシス（放出ノズル）」の働きを表す。
 
+> **Note on Simulation Visualization / シミュレーション描画に関する注記:**  
+> While the base trajectory is plotted continuously along `s_line`, the stepped pattern in the outer warp (`s >= s_warp`) is **not a plotting artifact**, but the direct manifestation of discrete quantization at `c_order = 10` ($C_{10}$).  
+> 基本軌道は `s_line` に沿って連続描画していますが、外縁ワープ（`s >= s_warp`）に見られるギザギザの段差は **描画ノイズではなく、`c_order = 10`（ $C_{10}$ ）の離散量子化による位相跳躍が直接現れたもの** です。
+
 ---
 
 ## 4. Comparison with Modern Astronomy / 現代天文学との対比まとめ

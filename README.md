@@ -3,8 +3,11 @@
 * **Author / 著者:** Moriaki Mizuno (`MU-300`)
 * **Framework / 体系:** Principal Ideal Cosmology (単項イデアル宇宙論)
 * [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25476990.svg)](https://doi.org/10.5281/zenodo.25476990)
-* **License / ライセンス:** CC0 1.0 Universal (Public Domain Dedication)
 
+> **Disclaimer / 免責事項（無保証）：**  
+> This work is provided **"AS IS"**, without warranty of any kind, express or implied, under CC0 1.0 Universal. The author assumes no liability for any damages or consequences arising from the use of this theoretical framework, documents, or simulation code.  
+> 本成果物（理論体系・文書・シミュレーションコード）は CC0 1.0 Universal に基づき **「現状有姿（AS IS）」かつ無保証** で提供されます。著者は、本内容の利用または参照によって生じたいかなる損害や結果についても一切の責任を負いません。
+* **Parent Monograph:** [*Principal Ideal Cosmology*](https://mu-300.github.io/Principal-Ideal-Cosmology-EN/) / [『単項イデアルによる数理モデル宇宙論』](https://mu-300.github.io/Principal-Ideal-Cosmology/)  
 ---
 
 ### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
